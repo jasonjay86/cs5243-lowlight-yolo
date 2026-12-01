@@ -10,7 +10,7 @@ trained on the enhanced data rather than only tested on it?
 |---|---|
 | Jason Johnson | SNR-Aware enhancement, evaluation harness, reporting |
 | Krutin Patel | CLAHE enhancement, project page |
-| Richard Zanni | YOLO detection pipeline, training |
+| Richard Zanni | RetinexFormer enhancement, YOLO pipeline & training |
 
 Project page: [`docs/index.html`](docs/index.html).
 
@@ -184,9 +184,10 @@ reconstructed from the split manifest plus the source annotations.
 ## Fine-tuning
 
 ```bash
-sbatch scripts/sbatch-yolo-finetuning          # raw
-sbatch scripts/sbatch-yolo-finetuning-clahe    # CLAHE
-sbatch scripts/sbatch-yolo-finetuning-snr      # SNR-Aware
+sbatch scripts/sbatch-yolo-finetuning                 # raw
+sbatch scripts/sbatch-yolo-finetuning-clahe           # CLAHE
+sbatch scripts/sbatch-yolo-finetuning-snr             # SNR-Aware
+sbatch scripts/sbatch-yolo-finetuning-retinexformer   # RetinexFormer
 ```
 
 Shared settings: image size 640, batch 64, AdamW, learning rate 1e-3, weight
